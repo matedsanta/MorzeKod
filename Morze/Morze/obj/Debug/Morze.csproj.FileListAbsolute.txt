@@ -1,0 +1,9 @@
+C:\Users\Mate\source\repos\Morze\Morze\bin\Debug\Morze.exe.config
+C:\Users\Mate\source\repos\Morze\Morze\bin\Debug\Morze.exe
+C:\Users\Mate\source\repos\Morze\Morze\bin\Debug\Morze.pdb
+C:\Users\Mate\source\repos\Morze\Morze\obj\Debug\Morze.csproj.AssemblyReference.cache
+C:\Users\Mate\source\repos\Morze\Morze\obj\Debug\Morze.csproj.CoreCompileInputs.cache
+C:\Users\Mate\source\repos\Morze\Morze\obj\Debug\Morze.exe
+C:\Users\Mate\source\repos\Morze\Morze\obj\Debug\Morze.pdb
+C:\Users\Mate\source\repos\Morze\Morze\bin\Debug\src\morze.txt
+C:\Users\Mate\source\repos\Morze\Morze\bin\Debug\src\morzeabc.txt
